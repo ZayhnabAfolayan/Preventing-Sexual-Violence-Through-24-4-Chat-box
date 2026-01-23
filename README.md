@@ -69,5 +69,4 @@ Quarterly: Outcome indicators and user feedback
 Annually: Impact assessment and program evaluation
 
 
-For questions or contributions, please contact the M&E team.Claude is AI and can make mistakes. Please double-check responses.
 
